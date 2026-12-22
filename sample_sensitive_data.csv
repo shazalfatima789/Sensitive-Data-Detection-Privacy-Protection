@@ -1,0 +1,401 @@
+Record_ID,Category,Text
+210,URL,https://example10.com
+281,Normal Text,Works in IT department and is based in Sialkot.
+34,Email,user34@example.com
+211,URL,https://example11.com
+94,Phone,03001763626
+85,Phone,03005091349
+330,Mixed Sensitive Data,Email: user30@example.com | Phone: 03007463219
+95,Phone,03001205779
+267,Normal Text,Works in Customer Support department and is based in Sialkot.
+127,CNIC,17355-5921894-5
+10,Email,user10@example.com
+362,Multiple Sensitive Fields,Email: user12@example.com | Phone: 03008672579 | CNIC: 84140-9309978-8 | IP: 192.168.131.29 | URL: https://example12.com
+57,Phone,03006049101
+73,Phone,03008190929
+133,CNIC,12875-7640518-4
+43,Email,user43@example.com
+279,Normal Text,Works in Marketing department and is based in Gujrat.
+377,Multiple Sensitive Fields,Email: user27@example.com | Phone: 03007047102 | CNIC: 42819-2382787-5 | IP: 192.168.171.232 | URL: https://example27.com
+232,URL,https://example32.com
+386,Multiple Sensitive Fields,Email: user36@example.com | Phone: 03001450038 | CNIC: 96298-6060836-3 | IP: 192.168.133.156 | URL: https://example36.com
+78,Phone,03005299055
+16,Email,user16@example.com
+392,Multiple Sensitive Fields,Email: user42@example.com | Phone: 03003561552 | CNIC: 46368-2402526-4 | IP: 192.168.21.131 | URL: https://example42.com
+272,Normal Text,Works in IT department and is based in Islamabad.
+1,Email,user1@example.com
+397,Multiple Sensitive Fields,Email: user47@example.com | Phone: 03001492516 | CNIC: 53910-8202871-4 | IP: 192.168.135.17 | URL: https://example47.com
+115,CNIC,75323-5896624-8
+226,URL,https://example26.com
+263,Normal Text,Works in HR department and is based in Gujrat.
+105,CNIC,88385-1668752-6
+396,Multiple Sensitive Fields,Email: user46@example.com | Phone: 03009774573 | CNIC: 77793-5349442-2 | IP: 192.168.96.33 | URL: https://example46.com
+194,IP Address,192.168.34.153
+262,Normal Text,Works in IT department and is based in Rawalpindi.
+58,Phone,03008411939
+233,URL,https://example33.com
+117,CNIC,46208-7961578-5
+114,CNIC,82384-7844947-1
+343,Mixed Sensitive Data,Email: user43@example.com | Phone: 03006563269
+159,IP Address,192.168.171.66
+142,CNIC,94889-2060605-7
+382,Multiple Sensitive Fields,Email: user32@example.com | Phone: 03003233823 | CNIC: 94092-3396676-1 | IP: 192.168.136.145 | URL: https://example32.com
+56,Phone,03005960271
+77,Phone,03003556551
+26,Email,user26@example.com
+83,Phone,03003955087
+383,Multiple Sensitive Fields,Email: user33@example.com | Phone: 03006891952 | CNIC: 37925-3539636-6 | IP: 192.168.158.176 | URL: https://example33.com
+149,CNIC,84000-4442778-1
+182,IP Address,192.168.113.18
+23,Email,user23@example.com
+174,IP Address,192.168.214.172
+47,Email,user47@example.com
+322,Mixed Sensitive Data,Email: user22@example.com | Phone: 03006565503
+339,Mixed Sensitive Data,Email: user39@example.com | Phone: 03005887726
+71,Phone,03004681284
+375,Multiple Sensitive Fields,Email: user25@example.com | Phone: 03003650523 | CNIC: 67840-8659103-0 | IP: 192.168.254.246 | URL: https://example25.com
+40,Email,user40@example.com
+224,URL,https://example24.com
+173,IP Address,192.168.192.111
+31,Email,user31@example.com
+153,IP Address,192.168.122.115
+125,CNIC,80912-1602286-9
+295,Normal Text,Works in Marketing department and is based in Lahore.
+256,Normal Text,Works in Finance department and is based in Faisalabad.
+79,Phone,03002813596
+102,CNIC,44675-4318855-6
+32,Email,user32@example.com
+353,Multiple Sensitive Fields,Email: user3@example.com | Phone: 03002911847 | CNIC: 44387-9212178-8 | IP: 192.168.248.164 | URL: https://example3.com
+269,Normal Text,Works in Operations department and is based in Faisalabad.
+395,Multiple Sensitive Fields,Email: user45@example.com | Phone: 03003946849 | CNIC: 25655-1212482-2 | IP: 192.168.180.3 | URL: https://example45.com
+74,Phone,03008628588
+321,Mixed Sensitive Data,Email: user21@example.com | Phone: 03007682298
+141,CNIC,71797-1419843-9
+6,Email,user6@example.com
+46,Email,user46@example.com
+389,Multiple Sensitive Fields,Email: user39@example.com | Phone: 03008060918 | CNIC: 57895-3898604-7 | IP: 192.168.245.253 | URL: https://example39.com
+247,URL,https://example47.com
+228,URL,https://example28.com
+370,Multiple Sensitive Fields,Email: user20@example.com | Phone: 03008583162 | CNIC: 19898-2561871-6 | IP: 192.168.132.192 | URL: https://example20.com
+177,IP Address,192.168.217.28
+290,Normal Text,Works in Customer Support department and is based in Karachi.
+4,Email,user4@example.com
+19,Email,user19@example.com
+203,URL,https://example3.com
+251,Normal Text,Works in Operations department and is based in Multan.
+275,Normal Text,Works in HR department and is based in Multan.
+64,Phone,03008425149
+249,URL,https://example49.com
+302,Mixed Sensitive Data,Email: user2@example.com | Phone: 03009034958
+109,CNIC,47777-7718473-8
+91,Phone,03004231028
+234,URL,https://example34.com
+336,Mixed Sensitive Data,Email: user36@example.com | Phone: 03006379868
+119,CNIC,55236-6577416-8
+221,URL,https://example21.com
+181,IP Address,192.168.194.145
+315,Mixed Sensitive Data,Email: user15@example.com | Phone: 03006946534
+374,Multiple Sensitive Fields,Email: user24@example.com | Phone: 03006766993 | CNIC: 99463-1812172-0 | IP: 192.168.26.161 | URL: https://example24.com
+381,Multiple Sensitive Fields,Email: user31@example.com | Phone: 03002718442 | CNIC: 23526-6257165-5 | IP: 192.168.226.77 | URL: https://example31.com
+240,URL,https://example40.com
+76,Phone,03002151225
+248,URL,https://example48.com
+111,CNIC,34586-9697969-5
+17,Email,user17@example.com
+67,Phone,03006363836
+154,IP Address,192.168.78.118
+8,Email,user8@example.com
+20,Email,user20@example.com
+138,CNIC,48684-6682698-1
+356,Multiple Sensitive Fields,Email: user6@example.com | Phone: 03004070977 | CNIC: 58929-3371602-8 | IP: 192.168.100.108 | URL: https://example6.com
+350,Mixed Sensitive Data,Email: user50@example.com | Phone: 03007795568
+132,CNIC,23979-4979651-6
+388,Multiple Sensitive Fields,Email: user38@example.com | Phone: 03002191383 | CNIC: 79243-1202450-5 | IP: 192.168.240.82 | URL: https://example38.com
+293,Normal Text,Works in Marketing department and is based in Islamabad.
+387,Multiple Sensitive Fields,Email: user37@example.com | Phone: 03007572491 | CNIC: 48737-1915518-3 | IP: 192.168.127.99 | URL: https://example37.com
+298,Normal Text,Works in IT department and is based in Sialkot.
+61,Phone,03007953166
+80,Phone,03004327421
+286,Normal Text,Works in Administration department and is based in Multan.
+306,Mixed Sensitive Data,Email: user6@example.com | Phone: 03005375063
+282,Normal Text,Works in Administration department and is based in Lahore.
+158,IP Address,192.168.106.87
+110,CNIC,25194-7780932-8
+18,Email,user18@example.com
+348,Mixed Sensitive Data,Email: user48@example.com | Phone: 03002930810
+25,Email,user25@example.com
+176,IP Address,192.168.30.104
+352,Multiple Sensitive Fields,Email: user2@example.com | Phone: 03002049645 | CNIC: 85674-2707116-8 | IP: 192.168.48.94 | URL: https://example2.com
+333,Mixed Sensitive Data,Email: user33@example.com | Phone: 03002290526
+168,IP Address,192.168.80.185
+246,URL,https://example46.com
+312,Mixed Sensitive Data,Email: user12@example.com | Phone: 03009184838
+146,CNIC,38477-8438733-7
+259,Normal Text,Works in HR department and is based in Faisalabad.
+178,IP Address,192.168.223.80
+120,CNIC,41300-7425184-3
+195,IP Address,192.168.12.106
+230,URL,https://example30.com
+266,Normal Text,Works in IT department and is based in Sialkot.
+219,URL,https://example19.com
+308,Mixed Sensitive Data,Email: user8@example.com | Phone: 03003822492
+37,Email,user37@example.com
+140,CNIC,69609-7183841-4
+292,Normal Text,Works in Customer Support department and is based in Karachi.
+156,IP Address,192.168.33.71
+197,IP Address,192.168.129.136
+285,Normal Text,Works in IT department and is based in Sialkot.
+60,Phone,03004340845
+112,CNIC,36680-5480460-8
+166,IP Address,192.168.2.47
+364,Multiple Sensitive Fields,Email: user14@example.com | Phone: 03005152891 | CNIC: 49021-1540736-7 | IP: 192.168.68.90 | URL: https://example14.com
+7,Email,user7@example.com
+334,Mixed Sensitive Data,Email: user34@example.com | Phone: 03002794698
+276,Normal Text,Works in HR department and is based in Sialkot.
+151,IP Address,192.168.29.170
+11,Email,user11@example.com
+193,IP Address,192.168.40.20
+104,CNIC,71433-6101803-6
+82,Phone,03008047416
+317,Mixed Sensitive Data,Email: user17@example.com | Phone: 03007362994
+399,Multiple Sensitive Fields,Email: user49@example.com | Phone: 03003639223 | CNIC: 43438-2726457-9 | IP: 192.168.173.186 | URL: https://example49.com
+376,Multiple Sensitive Fields,Email: user26@example.com | Phone: 03003213134 | CNIC: 95196-6064462-2 | IP: 192.168.224.239 | URL: https://example26.com
+209,URL,https://example9.com
+287,Normal Text,Works in Customer Support department and is based in Islamabad.
+169,IP Address,192.168.70.114
+354,Multiple Sensitive Fields,Email: user4@example.com | Phone: 03007585795 | CNIC: 86939-2916496-5 | IP: 192.168.91.217 | URL: https://example4.com
+90,Phone,03006549757
+378,Multiple Sensitive Fields,Email: user28@example.com | Phone: 03006125594 | CNIC: 40689-8201300-1 | IP: 192.168.181.25 | URL: https://example28.com
+164,IP Address,192.168.196.72
+148,CNIC,22015-4558545-9
+229,URL,https://example29.com
+93,Phone,03004816534
+70,Phone,03001098919
+124,CNIC,95175-2347467-5
+97,Phone,03003503120
+144,CNIC,60940-8610879-5
+327,Mixed Sensitive Data,Email: user27@example.com | Phone: 03007051545
+98,Phone,03004786401
+239,URL,https://example39.com
+69,Phone,03004470105
+24,Email,user24@example.com
+38,Email,user38@example.com
+145,CNIC,64379-2661307-7
+123,CNIC,63736-3589751-1
+183,IP Address,192.168.130.19
+68,Phone,03004589533
+199,IP Address,192.168.22.196
+325,Mixed Sensitive Data,Email: user25@example.com | Phone: 03004116163
+220,URL,https://example20.com
+318,Mixed Sensitive Data,Email: user18@example.com | Phone: 03008279795
+196,IP Address,192.168.62.80
+126,CNIC,66881-2651601-1
+147,CNIC,81364-7017548-0
+372,Multiple Sensitive Fields,Email: user22@example.com | Phone: 03002062512 | CNIC: 80048-7672565-3 | IP: 192.168.248.110 | URL: https://example22.com
+87,Phone,03001170307
+337,Mixed Sensitive Data,Email: user37@example.com | Phone: 03009237735
+341,Mixed Sensitive Data,Email: user41@example.com | Phone: 03007724393
+338,Mixed Sensitive Data,Email: user38@example.com | Phone: 03004352088
+355,Multiple Sensitive Fields,Email: user5@example.com | Phone: 03005990296 | CNIC: 90541-2421902-2 | IP: 192.168.81.31 | URL: https://example5.com
+335,Mixed Sensitive Data,Email: user35@example.com | Phone: 03006528792
+303,Mixed Sensitive Data,Email: user3@example.com | Phone: 03005748945
+184,IP Address,192.168.20.166
+204,URL,https://example4.com
+284,Normal Text,Works in IT department and is based in Gujrat.
+212,URL,https://example12.com
+283,Normal Text,Works in Customer Support department and is based in Sialkot.
+130,CNIC,70981-5825658-8
+39,Email,user39@example.com
+12,Email,user12@example.com
+326,Mixed Sensitive Data,Email: user26@example.com | Phone: 03002233237
+186,IP Address,192.168.130.166
+223,URL,https://example23.com
+113,CNIC,25915-1484348-9
+180,IP Address,192.168.66.51
+328,Mixed Sensitive Data,Email: user28@example.com | Phone: 03005525929
+300,Normal Text,Works in HR department and is based in Lahore.
+118,CNIC,47072-6008935-9
+369,Multiple Sensitive Fields,Email: user19@example.com | Phone: 03006403886 | CNIC: 42447-7588425-7 | IP: 192.168.37.148 | URL: https://example19.com
+278,Normal Text,Works in Administration department and is based in Multan.
+385,Multiple Sensitive Fields,Email: user35@example.com | Phone: 03003345961 | CNIC: 42477-5646746-1 | IP: 192.168.64.142 | URL: https://example35.com
+288,Normal Text,Works in Operations department and is based in Karachi.
+363,Multiple Sensitive Fields,Email: user13@example.com | Phone: 03007154919 | CNIC: 81046-1698108-7 | IP: 192.168.140.56 | URL: https://example13.com
+165,IP Address,192.168.238.169
+254,Normal Text,Works in HR department and is based in Multan.
+137,CNIC,80701-7138070-8
+155,IP Address,192.168.183.233
+200,IP Address,192.168.243.234
+198,IP Address,192.168.14.165
+393,Multiple Sensitive Fields,Email: user43@example.com | Phone: 03006481960 | CNIC: 61213-2109227-4 | IP: 192.168.179.112 | URL: https://example43.com
+3,Email,user3@example.com
+205,URL,https://example5.com
+116,CNIC,69871-3426689-6
+235,URL,https://example35.com
+238,URL,https://example38.com
+27,Email,user27@example.com
+121,CNIC,59968-7477326-2
+358,Multiple Sensitive Fields,Email: user8@example.com | Phone: 03005845843 | CNIC: 28388-4138993-5 | IP: 192.168.216.116 | URL: https://example8.com
+225,URL,https://example25.com
+361,Multiple Sensitive Fields,Email: user11@example.com | Phone: 03004699871 | CNIC: 48284-1548532-4 | IP: 192.168.58.138 | URL: https://example11.com
+379,Multiple Sensitive Fields,Email: user29@example.com | Phone: 03002307594 | CNIC: 27393-4794852-8 | IP: 192.168.175.114 | URL: https://example29.com
+351,Multiple Sensitive Fields,Email: user1@example.com | Phone: 03004310554 | CNIC: 68926-8206700-6 | IP: 192.168.2.181 | URL: https://example1.com
+380,Multiple Sensitive Fields,Email: user30@example.com | Phone: 03006764217 | CNIC: 25806-8085252-2 | IP: 192.168.123.19 | URL: https://example30.com
+128,CNIC,84177-4020853-2
+75,Phone,03002374158
+323,Mixed Sensitive Data,Email: user23@example.com | Phone: 03008333124
+30,Email,user30@example.com
+84,Phone,03008307727
+390,Multiple Sensitive Fields,Email: user40@example.com | Phone: 03002133008 | CNIC: 11807-5398739-3 | IP: 192.168.11.237 | URL: https://example40.com
+108,CNIC,63523-6591986-5
+250,URL,https://example50.com
+297,Normal Text,Works in Operations department and is based in Islamabad.
+134,CNIC,40162-6910964-3
+245,URL,https://example45.com
+185,IP Address,192.168.155.122
+291,Normal Text,Works in Finance department and is based in Karachi.
+45,Email,user45@example.com
+368,Multiple Sensitive Fields,Email: user18@example.com | Phone: 03007905438 | CNIC: 17770-5652716-2 | IP: 192.168.180.222 | URL: https://example18.com
+66,Phone,03005013879
+86,Phone,03004558780
+243,URL,https://example43.com
+187,IP Address,192.168.157.41
+160,IP Address,192.168.24.111
+13,Email,user13@example.com
+36,Email,user36@example.com
+29,Email,user29@example.com
+171,IP Address,192.168.171.79
+143,CNIC,15943-1624315-4
+319,Mixed Sensitive Data,Email: user19@example.com | Phone: 03004546989
+273,Normal Text,Works in Marketing department and is based in Faisalabad.
+222,URL,https://example22.com
+96,Phone,03005235884
+52,Phone,03005453786
+241,URL,https://example41.com
+299,Normal Text,Works in HR department and is based in Karachi.
+305,Mixed Sensitive Data,Email: user5@example.com | Phone: 03007219396
+179,IP Address,192.168.136.131
+42,Email,user42@example.com
+311,Mixed Sensitive Data,Email: user11@example.com | Phone: 03008650572
+207,URL,https://example7.com
+255,Normal Text,Works in Customer Support department and is based in Karachi.
+332,Mixed Sensitive Data,Email: user32@example.com | Phone: 03003448380
+5,Email,user5@example.com
+257,Normal Text,Works in Finance department and is based in Faisalabad.
+359,Multiple Sensitive Fields,Email: user9@example.com | Phone: 03007023677 | CNIC: 11256-9130388-2 | IP: 192.168.50.209 | URL: https://example9.com
+101,CNIC,40340-5833597-4
+227,URL,https://example27.com
+342,Mixed Sensitive Data,Email: user42@example.com | Phone: 03005164624
+214,URL,https://example14.com
+172,IP Address,192.168.243.55
+99,Phone,03002010496
+216,URL,https://example16.com
+62,Phone,03001093026
+48,Email,user48@example.com
+33,Email,user33@example.com
+268,Normal Text,Works in Marketing department and is based in Karachi.
+201,URL,https://example1.com
+357,Multiple Sensitive Fields,Email: user7@example.com | Phone: 03007437584 | CNIC: 65448-4116429-7 | IP: 192.168.163.138 | URL: https://example7.com
+28,Email,user28@example.com
+313,Mixed Sensitive Data,Email: user13@example.com | Phone: 03005609384
+231,URL,https://example31.com
+261,Normal Text,Works in Customer Support department and is based in Rawalpindi.
+289,Normal Text,Works in Marketing department and is based in Faisalabad.
+163,IP Address,192.168.130.55
+371,Multiple Sensitive Fields,Email: user21@example.com | Phone: 03009188027 | CNIC: 52898-1041491-1 | IP: 192.168.188.249 | URL: https://example21.com
+139,CNIC,98647-7667458-8
+63,Phone,03005180853
+136,CNIC,27224-2512187-4
+129,CNIC,75230-3401116-3
+9,Email,user9@example.com
+65,Phone,03008963715
+301,Mixed Sensitive Data,Email: user1@example.com | Phone: 03004504577
+15,Email,user15@example.com
+157,IP Address,192.168.155.111
+41,Email,user41@example.com
+367,Multiple Sensitive Fields,Email: user17@example.com | Phone: 03003824903 | CNIC: 52421-5909595-4 | IP: 192.168.147.69 | URL: https://example17.com
+324,Mixed Sensitive Data,Email: user24@example.com | Phone: 03006475691
+217,URL,https://example17.com
+280,Normal Text,Works in Operations department and is based in Lahore.
+347,Mixed Sensitive Data,Email: user47@example.com | Phone: 03008988681
+237,URL,https://example37.com
+208,URL,https://example8.com
+213,URL,https://example13.com
+296,Normal Text,Works in Operations department and is based in Faisalabad.
+365,Multiple Sensitive Fields,Email: user15@example.com | Phone: 03002969410 | CNIC: 41056-4521171-9 | IP: 192.168.177.90 | URL: https://example15.com
+252,Normal Text,Works in HR department and is based in Islamabad.
+391,Multiple Sensitive Fields,Email: user41@example.com | Phone: 03005806467 | CNIC: 92388-9406206-6 | IP: 192.168.109.180 | URL: https://example41.com
+366,Multiple Sensitive Fields,Email: user16@example.com | Phone: 03003335975 | CNIC: 37082-4471922-0 | IP: 192.168.146.90 | URL: https://example16.com
+304,Mixed Sensitive Data,Email: user4@example.com | Phone: 03009603633
+270,Normal Text,Works in HR department and is based in Gujrat.
+202,URL,https://example2.com
+162,IP Address,192.168.223.235
+44,Email,user44@example.com
+218,URL,https://example18.com
+191,IP Address,192.168.209.33
+310,Mixed Sensitive Data,Email: user10@example.com | Phone: 03003306725
+260,Normal Text,Works in Finance department and is based in Sialkot.
+106,CNIC,40005-1348050-4
+54,Phone,03009722815
+2,Email,user2@example.com
+50,Email,user50@example.com
+81,Phone,03001689025
+206,URL,https://example6.com
+35,Email,user35@example.com
+264,Normal Text,Works in Marketing department and is based in Rawalpindi.
+92,Phone,03009123504
+340,Mixed Sensitive Data,Email: user40@example.com | Phone: 03003586094
+53,Phone,03009580255
+346,Mixed Sensitive Data,Email: user46@example.com | Phone: 03003376915
+265,Normal Text,Works in IT department and is based in Karachi.
+242,URL,https://example42.com
+14,Email,user14@example.com
+316,Mixed Sensitive Data,Email: user16@example.com | Phone: 03005080351
+89,Phone,03007784725
+274,Normal Text,Works in HR department and is based in Sialkot.
+167,IP Address,192.168.192.136
+329,Mixed Sensitive Data,Email: user29@example.com | Phone: 03001440601
+394,Multiple Sensitive Fields,Email: user44@example.com | Phone: 03002446410 | CNIC: 66948-2945931-7 | IP: 192.168.157.156 | URL: https://example44.com
+135,CNIC,92345-2630140-0
+307,Mixed Sensitive Data,Email: user7@example.com | Phone: 03005122665
+384,Multiple Sensitive Fields,Email: user34@example.com | Phone: 03002685524 | CNIC: 28351-3066235-9 | IP: 192.168.187.99 | URL: https://example34.com
+320,Mixed Sensitive Data,Email: user20@example.com | Phone: 03001552000
+244,URL,https://example44.com
+55,Phone,03003090865
+51,Phone,03009546409
+175,IP Address,192.168.236.20
+190,IP Address,192.168.80.248
+398,Multiple Sensitive Fields,Email: user48@example.com | Phone: 03008636951 | CNIC: 76949-7041876-0 | IP: 192.168.128.220 | URL: https://example48.com
+188,IP Address,192.168.14.203
+170,IP Address,192.168.194.132
+59,Phone,03009647849
+49,Email,user49@example.com
+345,Mixed Sensitive Data,Email: user45@example.com | Phone: 03009099554
+236,URL,https://example36.com
+253,Normal Text,Works in Marketing department and is based in Multan.
+22,Email,user22@example.com
+314,Mixed Sensitive Data,Email: user14@example.com | Phone: 03002615878
+161,IP Address,192.168.245.144
+277,Normal Text,Works in Marketing department and is based in Multan.
+192,IP Address,192.168.93.80
+294,Normal Text,Works in HR department and is based in Karachi.
+344,Mixed Sensitive Data,Email: user44@example.com | Phone: 03007276684
+258,Normal Text,Works in Customer Support department and is based in Lahore.
+309,Mixed Sensitive Data,Email: user9@example.com | Phone: 03001985360
+150,CNIC,40539-6512314-2
+131,CNIC,93746-8118722-4
+152,IP Address,192.168.45.68
+360,Multiple Sensitive Fields,Email: user10@example.com | Phone: 03009249791 | CNIC: 64477-8446596-7 | IP: 192.168.43.22 | URL: https://example10.com
+100,Phone,03005024269
+373,Multiple Sensitive Fields,Email: user23@example.com | Phone: 03006416778 | CNIC: 47171-6666591-8 | IP: 192.168.148.34 | URL: https://example23.com
+88,Phone,03005031966
+331,Mixed Sensitive Data,Email: user31@example.com | Phone: 03009742683
+215,URL,https://example15.com
+122,CNIC,23154-8387112-1
+400,Multiple Sensitive Fields,Email: user50@example.com | Phone: 03009536665 | CNIC: 10336-1738833-0 | IP: 192.168.63.12 | URL: https://example50.com
+21,Email,user21@example.com
+189,IP Address,192.168.65.186
+72,Phone,03003768991
+107,CNIC,46458-4044882-9
+271,Normal Text,Works in HR department and is based in Sialkot.
+349,Mixed Sensitive Data,Email: user49@example.com | Phone: 03003926839
+103,CNIC,19359-2000560-2

@@ -1,0 +1,8 @@
+Test,Expected,Actual,Status
+Email,Email,Email,PASS
+Phone,Phone,Phone,PASS
+CNIC,CNIC,CNIC,PASS
+IP Address,IP Address,IP Address,PASS
+URL,URL,URL,PASS
+Normal Text,None,None,PASS
+Invalid IP,None,None,PASS

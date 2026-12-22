@@ -1,0 +1,7 @@
+Test,Input,Expected,Actual,Status
+Email Masking,user34@example.com,u*****@example.com,u*****@example.com,PASS
+Phone Masking,03001763626,03*******26,03*******26,PASS
+CNIC Masking,17355-5921894-5,*****-*******-*,*****-*******-*,PASS
+IP Address Masking,192.168.131.29,***.***.***.***,***.***.***.***,PASS
+URL Masking,https://example10.com,https://************,https://************,PASS
+Normal Text Unchanged,Works in IT department.,Works in IT department.,Works in IT department.,PASS

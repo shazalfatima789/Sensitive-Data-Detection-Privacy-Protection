@@ -1,0 +1,401 @@
+File_Name,Record_ID,Detected_Types,Detection_Count,Masked_Text
+sample_sensitive_data (5).csv,1,URL,1,https://************
+sample_sensitive_data (5).csv,2,None,0,Works in IT department and is based in Sialkot.
+sample_sensitive_data (5).csv,3,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,4,URL,1,https://************
+sample_sensitive_data (5).csv,5,Phone,1,03*******26
+sample_sensitive_data (5).csv,6,Phone,1,03*******49
+sample_sensitive_data (5).csv,7,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******19
+sample_sensitive_data (5).csv,8,Phone,1,03*******79
+sample_sensitive_data (5).csv,9,None,0,Works in Customer Support department and is based in Sialkot.
+sample_sensitive_data (5).csv,10,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,11,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,12,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******79 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,13,Phone,1,03*******01
+sample_sensitive_data (5).csv,14,Phone,1,03*******29
+sample_sensitive_data (5).csv,15,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,16,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,17,None,0,Works in Marketing department and is based in Gujrat.
+sample_sensitive_data (5).csv,18,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******02 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,19,URL,1,https://************
+sample_sensitive_data (5).csv,20,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******38 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,21,Phone,1,03*******55
+sample_sensitive_data (5).csv,22,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,23,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******52 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,24,None,0,Works in IT department and is based in Islamabad.
+sample_sensitive_data (5).csv,25,Email,1,u****@example.com
+sample_sensitive_data (5).csv,26,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******16 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,27,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,28,URL,1,https://************
+sample_sensitive_data (5).csv,29,None,0,Works in HR department and is based in Gujrat.
+sample_sensitive_data (5).csv,30,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,31,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******73 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,32,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,33,None,0,Works in IT department and is based in Rawalpindi.
+sample_sensitive_data (5).csv,34,Phone,1,03*******39
+sample_sensitive_data (5).csv,35,URL,1,https://************
+sample_sensitive_data (5).csv,36,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,37,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,38,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******69
+sample_sensitive_data (5).csv,39,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,40,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,41,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******23 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,42,Phone,1,03*******71
+sample_sensitive_data (5).csv,43,Phone,1,03*******51
+sample_sensitive_data (5).csv,44,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,45,Phone,1,03*******87
+sample_sensitive_data (5).csv,46,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******52 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,47,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,48,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,49,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,50,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,51,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,52,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******03
+sample_sensitive_data (5).csv,53,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******26
+sample_sensitive_data (5).csv,54,Phone,1,03*******84
+sample_sensitive_data (5).csv,55,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******23 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,56,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,57,URL,1,https://************
+sample_sensitive_data (5).csv,58,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,59,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,60,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,61,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,62,None,0,Works in Marketing department and is based in Lahore.
+sample_sensitive_data (5).csv,63,None,0,Works in Finance department and is based in Faisalabad.
+sample_sensitive_data (5).csv,64,Phone,1,03*******96
+sample_sensitive_data (5).csv,65,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,66,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,67,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******47 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,68,None,0,Works in Operations department and is based in Faisalabad.
+sample_sensitive_data (5).csv,69,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******49 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,70,Phone,1,03*******88
+sample_sensitive_data (5).csv,71,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******98
+sample_sensitive_data (5).csv,72,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,73,Email,1,u****@example.com
+sample_sensitive_data (5).csv,74,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,75,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******18 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,76,URL,1,https://************
+sample_sensitive_data (5).csv,77,URL,1,https://************
+sample_sensitive_data (5).csv,78,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******62 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,79,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,80,None,0,Works in Customer Support department and is based in Karachi.
+sample_sensitive_data (5).csv,81,Email,1,u****@example.com
+sample_sensitive_data (5).csv,82,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,83,URL,1,https://************
+sample_sensitive_data (5).csv,84,None,0,Works in Operations department and is based in Multan.
+sample_sensitive_data (5).csv,85,None,0,Works in HR department and is based in Multan.
+sample_sensitive_data (5).csv,86,Phone,1,03*******49
+sample_sensitive_data (5).csv,87,URL,1,https://************
+sample_sensitive_data (5).csv,88,"Email, Phone",2,Email: u****@example.com | Phone: 03*******58
+sample_sensitive_data (5).csv,89,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,90,Phone,1,03*******28
+sample_sensitive_data (5).csv,91,URL,1,https://************
+sample_sensitive_data (5).csv,92,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******68
+sample_sensitive_data (5).csv,93,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,94,URL,1,https://************
+sample_sensitive_data (5).csv,95,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,96,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******34
+sample_sensitive_data (5).csv,97,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******93 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,98,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******42 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,99,URL,1,https://************
+sample_sensitive_data (5).csv,100,Phone,1,03*******25
+sample_sensitive_data (5).csv,101,URL,1,https://************
+sample_sensitive_data (5).csv,102,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,103,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,104,Phone,1,03*******36
+sample_sensitive_data (5).csv,105,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,106,Email,1,u****@example.com
+sample_sensitive_data (5).csv,107,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,108,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,109,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******77 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,110,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******68
+sample_sensitive_data (5).csv,111,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,112,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******83 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,113,None,0,Works in Marketing department and is based in Islamabad.
+sample_sensitive_data (5).csv,114,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******91 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,115,None,0,Works in IT department and is based in Sialkot.
+sample_sensitive_data (5).csv,116,Phone,1,03*******66
+sample_sensitive_data (5).csv,117,Phone,1,03*******21
+sample_sensitive_data (5).csv,118,None,0,Works in Administration department and is based in Multan.
+sample_sensitive_data (5).csv,119,"Email, Phone",2,Email: u****@example.com | Phone: 03*******63
+sample_sensitive_data (5).csv,120,None,0,Works in Administration department and is based in Lahore.
+sample_sensitive_data (5).csv,121,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,122,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,123,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,124,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******10
+sample_sensitive_data (5).csv,125,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,126,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,127,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******45 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,128,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******26
+sample_sensitive_data (5).csv,129,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,130,URL,1,https://************
+sample_sensitive_data (5).csv,131,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******38
+sample_sensitive_data (5).csv,132,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,133,None,0,Works in HR department and is based in Faisalabad.
+sample_sensitive_data (5).csv,134,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,135,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,136,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,137,URL,1,https://************
+sample_sensitive_data (5).csv,138,None,0,Works in IT department and is based in Sialkot.
+sample_sensitive_data (5).csv,139,URL,1,https://************
+sample_sensitive_data (5).csv,140,"Email, Phone",2,Email: u****@example.com | Phone: 03*******92
+sample_sensitive_data (5).csv,141,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,142,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,143,None,0,Works in Customer Support department and is based in Karachi.
+sample_sensitive_data (5).csv,144,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,145,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,146,None,0,Works in IT department and is based in Sialkot.
+sample_sensitive_data (5).csv,147,Phone,1,03*******45
+sample_sensitive_data (5).csv,148,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,149,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,150,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******91 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,151,Email,1,u****@example.com
+sample_sensitive_data (5).csv,152,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******98
+sample_sensitive_data (5).csv,153,None,0,Works in HR department and is based in Sialkot.
+sample_sensitive_data (5).csv,154,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,155,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,156,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,157,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,158,Phone,1,03*******16
+sample_sensitive_data (5).csv,159,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******94
+sample_sensitive_data (5).csv,160,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******23 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,161,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******34 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,162,URL,1,https://************
+sample_sensitive_data (5).csv,163,None,0,Works in Customer Support department and is based in Islamabad.
+sample_sensitive_data (5).csv,164,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,165,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******95 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,166,Phone,1,03*******57
+sample_sensitive_data (5).csv,167,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******94 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,168,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,169,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,170,URL,1,https://************
+sample_sensitive_data (5).csv,171,Phone,1,03*******34
+sample_sensitive_data (5).csv,172,Phone,1,03*******19
+sample_sensitive_data (5).csv,173,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,174,Phone,1,03*******20
+sample_sensitive_data (5).csv,175,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,176,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******45
+sample_sensitive_data (5).csv,177,Phone,1,03*******01
+sample_sensitive_data (5).csv,178,URL,1,https://************
+sample_sensitive_data (5).csv,179,Phone,1,03*******05
+sample_sensitive_data (5).csv,180,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,181,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,182,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,183,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,184,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,185,Phone,1,03*******33
+sample_sensitive_data (5).csv,186,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,187,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******63
+sample_sensitive_data (5).csv,188,URL,1,https://************
+sample_sensitive_data (5).csv,189,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******95
+sample_sensitive_data (5).csv,190,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,191,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,192,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,193,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******12 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,194,Phone,1,03*******07
+sample_sensitive_data (5).csv,195,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******35
+sample_sensitive_data (5).csv,196,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******93
+sample_sensitive_data (5).csv,197,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******88
+sample_sensitive_data (5).csv,198,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******96 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,199,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******92
+sample_sensitive_data (5).csv,200,"Email, Phone",2,Email: u****@example.com | Phone: 03*******45
+sample_sensitive_data (5).csv,201,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,202,URL,1,https://************
+sample_sensitive_data (5).csv,203,None,0,Works in IT department and is based in Gujrat.
+sample_sensitive_data (5).csv,204,URL,1,https://************
+sample_sensitive_data (5).csv,205,None,0,Works in Customer Support department and is based in Sialkot.
+sample_sensitive_data (5).csv,206,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,207,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,208,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,209,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******37
+sample_sensitive_data (5).csv,210,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,211,URL,1,https://************
+sample_sensitive_data (5).csv,212,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,213,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,214,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******29
+sample_sensitive_data (5).csv,215,None,0,Works in HR department and is based in Lahore.
+sample_sensitive_data (5).csv,216,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,217,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******86 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,218,None,0,Works in Administration department and is based in Multan.
+sample_sensitive_data (5).csv,219,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******61 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,220,None,0,Works in Operations department and is based in Karachi.
+sample_sensitive_data (5).csv,221,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******19 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,222,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,223,None,0,Works in HR department and is based in Multan.
+sample_sensitive_data (5).csv,224,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,225,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,226,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,227,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,228,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******60 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,229,Email,1,u****@example.com
+sample_sensitive_data (5).csv,230,URL,1,https://************
+sample_sensitive_data (5).csv,231,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,232,URL,1,https://************
+sample_sensitive_data (5).csv,233,URL,1,https://************
+sample_sensitive_data (5).csv,234,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,235,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,236,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******43 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,237,URL,1,https://************
+sample_sensitive_data (5).csv,238,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******71 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,239,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******94 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,240,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******54 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,241,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******17 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,242,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,243,Phone,1,03*******58
+sample_sensitive_data (5).csv,244,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******24
+sample_sensitive_data (5).csv,245,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,246,Phone,1,03*******27
+sample_sensitive_data (5).csv,247,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******08 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,248,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,249,URL,1,https://************
+sample_sensitive_data (5).csv,250,None,0,Works in Operations department and is based in Islamabad.
+sample_sensitive_data (5).csv,251,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,252,URL,1,https://************
+sample_sensitive_data (5).csv,253,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,254,None,0,Works in Finance department and is based in Karachi.
+sample_sensitive_data (5).csv,255,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,256,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******38 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,257,Phone,1,03*******79
+sample_sensitive_data (5).csv,258,Phone,1,03*******80
+sample_sensitive_data (5).csv,259,URL,1,https://************
+sample_sensitive_data (5).csv,260,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,261,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,262,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,263,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,264,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,265,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,266,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,267,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******89
+sample_sensitive_data (5).csv,268,None,0,Works in Marketing department and is based in Faisalabad.
+sample_sensitive_data (5).csv,269,URL,1,https://************
+sample_sensitive_data (5).csv,270,Phone,1,03*******84
+sample_sensitive_data (5).csv,271,Phone,1,03*******86
+sample_sensitive_data (5).csv,272,URL,1,https://************
+sample_sensitive_data (5).csv,273,None,0,Works in HR department and is based in Karachi.
+sample_sensitive_data (5).csv,274,"Email, Phone",2,Email: u****@example.com | Phone: 03*******96
+sample_sensitive_data (5).csv,275,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,276,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,277,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******72
+sample_sensitive_data (5).csv,278,URL,1,https://************
+sample_sensitive_data (5).csv,279,None,0,Works in Customer Support department and is based in Karachi.
+sample_sensitive_data (5).csv,280,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******80
+sample_sensitive_data (5).csv,281,Email,1,u****@example.com
+sample_sensitive_data (5).csv,282,None,0,Works in Finance department and is based in Faisalabad.
+sample_sensitive_data (5).csv,283,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******77 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,284,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,285,URL,1,https://************
+sample_sensitive_data (5).csv,286,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******24
+sample_sensitive_data (5).csv,287,URL,1,https://************
+sample_sensitive_data (5).csv,288,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,289,Phone,1,03*******96
+sample_sensitive_data (5).csv,290,URL,1,https://************
+sample_sensitive_data (5).csv,291,Phone,1,03*******26
+sample_sensitive_data (5).csv,292,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,293,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,294,None,0,Works in Marketing department and is based in Karachi.
+sample_sensitive_data (5).csv,295,URL,1,https://************
+sample_sensitive_data (5).csv,296,"Email, Phone, CNIC, IP Address, URL",5,Email: u****@example.com | Phone: 03*******84 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,297,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,298,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******84
+sample_sensitive_data (5).csv,299,URL,1,https://************
+sample_sensitive_data (5).csv,300,None,0,Works in Customer Support department and is based in Rawalpindi.
+sample_sensitive_data (5).csv,301,None,0,Works in Marketing department and is based in Faisalabad.
+sample_sensitive_data (5).csv,302,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,303,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******27 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,304,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,305,Phone,1,03*******53
+sample_sensitive_data (5).csv,306,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,307,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,308,Email,1,u****@example.com
+sample_sensitive_data (5).csv,309,Phone,1,03*******15
+sample_sensitive_data (5).csv,310,"Email, Phone",2,Email: u****@example.com | Phone: 03*******77
+sample_sensitive_data (5).csv,311,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,312,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,313,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,314,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******03 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,315,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******91
+sample_sensitive_data (5).csv,316,URL,1,https://************
+sample_sensitive_data (5).csv,317,None,0,Works in Operations department and is based in Lahore.
+sample_sensitive_data (5).csv,318,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******81
+sample_sensitive_data (5).csv,319,URL,1,https://************
+sample_sensitive_data (5).csv,320,URL,1,https://************
+sample_sensitive_data (5).csv,321,URL,1,https://************
+sample_sensitive_data (5).csv,322,None,0,Works in Operations department and is based in Faisalabad.
+sample_sensitive_data (5).csv,323,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******10 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,324,None,0,Works in HR department and is based in Islamabad.
+sample_sensitive_data (5).csv,325,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******67 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,326,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******75 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,327,"Email, Phone",2,Email: u****@example.com | Phone: 03*******33
+sample_sensitive_data (5).csv,328,None,0,Works in HR department and is based in Gujrat.
+sample_sensitive_data (5).csv,329,URL,1,https://************
+sample_sensitive_data (5).csv,330,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,331,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,332,URL,1,https://************
+sample_sensitive_data (5).csv,333,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,334,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******25
+sample_sensitive_data (5).csv,335,None,0,Works in Finance department and is based in Sialkot.
+sample_sensitive_data (5).csv,336,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,337,Phone,1,03*******15
+sample_sensitive_data (5).csv,338,Email,1,u****@example.com
+sample_sensitive_data (5).csv,339,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,340,Phone,1,03*******25
+sample_sensitive_data (5).csv,341,URL,1,https://************
+sample_sensitive_data (5).csv,342,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,343,None,0,Works in Marketing department and is based in Rawalpindi.
+sample_sensitive_data (5).csv,344,Phone,1,03*******04
+sample_sensitive_data (5).csv,345,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******94
+sample_sensitive_data (5).csv,346,Phone,1,03*******55
+sample_sensitive_data (5).csv,347,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******15
+sample_sensitive_data (5).csv,348,None,0,Works in IT department and is based in Karachi.
+sample_sensitive_data (5).csv,349,URL,1,https://************
+sample_sensitive_data (5).csv,350,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,351,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******51
+sample_sensitive_data (5).csv,352,Phone,1,03*******25
+sample_sensitive_data (5).csv,353,None,0,Works in HR department and is based in Sialkot.
+sample_sensitive_data (5).csv,354,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,355,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******01
+sample_sensitive_data (5).csv,356,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******10 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,357,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,358,"Email, Phone",2,Email: u****@example.com | Phone: 03*******65
+sample_sensitive_data (5).csv,359,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******24 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,360,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******00
+sample_sensitive_data (5).csv,361,URL,1,https://************
+sample_sensitive_data (5).csv,362,Phone,1,03*******65
+sample_sensitive_data (5).csv,363,Phone,1,03*******09
+sample_sensitive_data (5).csv,364,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,365,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,366,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******51 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,367,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,368,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,369,Phone,1,03*******49
+sample_sensitive_data (5).csv,370,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,371,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******54
+sample_sensitive_data (5).csv,372,URL,1,https://************
+sample_sensitive_data (5).csv,373,None,0,Works in Marketing department and is based in Multan.
+sample_sensitive_data (5).csv,374,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,375,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******78
+sample_sensitive_data (5).csv,376,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,377,None,0,Works in Marketing department and is based in Multan.
+sample_sensitive_data (5).csv,378,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,379,None,0,Works in HR department and is based in Karachi.
+sample_sensitive_data (5).csv,380,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******84
+sample_sensitive_data (5).csv,381,None,0,Works in Customer Support department and is based in Lahore.
+sample_sensitive_data (5).csv,382,"Email, Phone",2,Email: u****@example.com | Phone: 03*******60
+sample_sensitive_data (5).csv,383,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,384,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,385,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,386,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******91 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,387,Phone,1,03*******69
+sample_sensitive_data (5).csv,388,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******78 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,389,Phone,1,03*******66
+sample_sensitive_data (5).csv,390,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******83
+sample_sensitive_data (5).csv,391,URL,1,https://************
+sample_sensitive_data (5).csv,392,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,393,"Email, Phone, CNIC, IP Address, URL",5,Email: u*****@example.com | Phone: 03*******65 | CNIC: *****-*******-* | IP: ***.***.***.*** | URL: https://************
+sample_sensitive_data (5).csv,394,Email,1,u*****@example.com
+sample_sensitive_data (5).csv,395,IP Address,1,***.***.***.***
+sample_sensitive_data (5).csv,396,Phone,1,03*******91
+sample_sensitive_data (5).csv,397,CNIC,1,*****-*******-*
+sample_sensitive_data (5).csv,398,None,0,Works in HR department and is based in Sialkot.
+sample_sensitive_data (5).csv,399,"Email, Phone",2,Email: u*****@example.com | Phone: 03*******39
+sample_sensitive_data (5).csv,400,CNIC,1,*****-*******-*
