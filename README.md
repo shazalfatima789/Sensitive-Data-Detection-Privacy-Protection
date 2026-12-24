@@ -33,7 +33,7 @@ This project is a Python-based tool designed to detect sensitive information in 
 - Google Colab
 
 ## Project Results
-
+| --- | --- |
 - Total records analyzed: 400
 - Records containing sensitive data: 350
 - Sensitive values detected: 600
@@ -71,7 +71,7 @@ Three graphs are generated:
 
 - Detection by category
 - Risk distribution
-- Masking results&#x20;
+- Masking results
 
 ## How to Run
 
@@ -81,10 +81,16 @@ Three graphs are generated:
 4. Optionally upload a TXT or CSV file for analysis.
 5. Review the generated reports and visualizations.
 
-## Privacy Note
+## Limitations
+
+- Evaluated only on synthetic data generated in the same formats the patterns target, so the 100% detection rate is expected by design,  not a measure of real-world accuracy.
+- Phone numbers are matched only in the 03XXXXXXXXX format (not +92 or dashed forms); CNICs only with dashes.
+- URLs are matched only when they start with http:// or https://.
+- Some valid-looking IP addresses (for example version numbers like 1.2.3.4) are masked as false positives.
+ 
+ ## Privacy Note
 
 The repository uses synthetic sample data for demonstration. Do not upload real personal or confidential information to a public repository.
 
 Safe Report: The uploaded file analysis generates a privacy-safe CSV report (uploaded_masked_report.csv). It excludes the original unmasked text and contains only masked text, detected data types, detection counts, record IDs, and file names. This helps prevent the exposure of original sensitive information in exported reports
 
-This project focuses on regex-based detection and masking of selected sensitive data types.
