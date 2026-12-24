@@ -33,7 +33,7 @@ This project is a Python-based tool designed to detect sensitive information in 
 - Google Colab
 
 ## Project Results
-| --- | --- |
+
 - Total records analyzed: 400
 - Records containing sensitive data: 350
 - Sensitive values detected: 600
